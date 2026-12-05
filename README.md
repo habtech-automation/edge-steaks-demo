@@ -1,4 +1,3 @@
-# Edge Steaks and Seafood, Florida demo website
+# The Native Restaurant Demo Website
 
-Demo one page website built by Habtech for Edge Steaks and Seafood, Florida.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built for The Native Restaurant (Apo, Abuja) by Habtech. Not the live website.
